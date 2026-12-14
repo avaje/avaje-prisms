@@ -28,7 +28,7 @@
 		<dependency>
 			<groupId>io.avaje</groupId>
 			<artifactId>avaje-jsonb</artifactId>
-			<version>3.16</version>
+			<version>3.17</version>
 		</dependency>
 		<dependency>
 			<groupId>jakarta.inject</groupId>
@@ -48,7 +48,7 @@
     <dependency>
       <groupId>io.avaje</groupId>
       <artifactId>junit</artifactId>
-      <version>1.8</version>
+      <version>17.0</version>
     </dependency>
     <dependency>
       <groupId>jakarta.validation</groupId>
